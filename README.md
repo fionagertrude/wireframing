@@ -23,3 +23,14 @@ In summary: Low-fidelity wireframes help explore ideas quickly, while high-fidel
 
 Figma is a powerful tool for wireframing because it combines easy design creation with real-time collaboration. It allows multiple users to work on the same project simultaneously, making teamwork and feedback seamless. Figma’s intuitive interface, pre-built design components, and cloud-based access make it simple to create, share, and edit wireframes from anywhere. Its powerful vector editing tools and prototyping features also help designers move smoothly from basic wireframes to interactive, high-fidelity designs—all within one platform. 
 
+Areal world example is Example: For a real estate website, wireframes were created to show property listings, search filters, and navigation. Early feedback revealed that users struggled to find the advanced search and key property details.
+
+Resolution:
+The team adjusted the layout—making the search bar more prominent and organizing property details into clear sections—before development began.
+
+Impact:
+The final site was more intuitive, letting users find and compare properties easily, improving engagement and inquiries.
+
+Conclusion:
+Wireframing gave a visual preview of the site, helping identify usability issues early and ensuring a user-friendly design.
+
